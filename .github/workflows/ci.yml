@@ -105,7 +105,7 @@ jobs:
       # 要求 1.88.0、sha2 0.11 要求 1.88、uuid 1.29 要求 1.89.0，取最大值 1.89。
       # 此前写 1.85 是假声明，被 cargo +1.85.0 check --locked 直接拒绝。
       - name: 配置 Rust 1.89.0 (MSRV)
-        uses: dtolnay/rust-toolchain@1.89.0
+        uses: dtolnay/rust-toolchain@1.120.0
       - name: MSRV check (cargo +1.89.0 check --locked)
         run: cargo +1.89.0 check --locked -p yingmu-core
       - name: MSRV test (cargo +1.89.0 test --locked)
