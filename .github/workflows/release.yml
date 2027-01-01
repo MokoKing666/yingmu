@@ -183,7 +183,7 @@ jobs:
           NODE
       # 只允许上传本工作流内刚构建、并已通过上一步校验的产物。
       - name: 创建 GitHub Release 并上传安装包与校验和
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ github.ref_name }}
           name: 影幕 YingMu ${{ github.ref_name }}
